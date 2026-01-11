@@ -1,0 +1,7 @@
+{
+  "name": "ProShot AI - Professional Headshot Studio",
+  "description": "Transform casual selfies into professional corporate headshots using Gemini 2.5 Flash Image. Choose from various styles or use natural language to edit your photos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
